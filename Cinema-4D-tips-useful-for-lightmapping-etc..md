@@ -1,6 +1,20 @@
-Tips on how to do things I forget how to do.
+# Tips on how to do things I forget how to do.
 
-Getting a texture to stick to multiple objects, to generate UVW tags for Unreal and Redshift Mesh Lights.
+**Texturing Multiple Redshift Mesh Lights:**
+
+1) Load the image that you want to use into a mesh light before you make multiples. It goes in the color channel.
+
+2) The mapping of the texture is dependent on the UVW tag of the mesh you are using. It doesn't work with flat mapping.
+
+3) If you want to arrange your exploded screen by putting the meshes in a cloner, you need to position the meshes first and then link them to the mesh lights.
+
+
+
+
+
+
+
+**Getting a texture to stick to multiple objects, to generate UVW tags for Unreal and Redshift Mesh Lights.**
 
 1) Group your objects.
 
